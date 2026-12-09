@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AAnim
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: fa07a98f50e15ab498d231e86df56b53, type: 3}
+    - {fileID: 2800000, guid: ed8e0d5e2da1fc74eafd70bd69e1624f, type: 3}
+    - {fileID: 2800000, guid: 4086c69d8f4a9ab4baabce8045e46096, type: 3}
+    - {fileID: 2800000, guid: cc1abc718fcfc3d4eadd41f3820778b9, type: 3}
+    - {fileID: 2800000, guid: c722e602bc09cbf4a878e1c91931bda7, type: 3}
+    - {fileID: 2800000, guid: 78ca2354c5634dd49b5f0d54c0611bba, type: 3}
+    - {fileID: 2800000, guid: 762984c1260a45c47a8efdbbd574ee49, type: 3}
+    - {fileID: 2800000, guid: 9b1659c1c59960e449afb4bd0fa0cca5, type: 3}
+    - {fileID: 2800000, guid: d282de6ffddfb154799c346a9d1abcc0, type: 3}
+    - {fileID: 2800000, guid: ca260b65e71d18e46957e531e6f34b4c, type: 3}
+    - {fileID: 2800000, guid: 1efd24bbcdb51e44f9d9390528c09b48, type: 3}
+    - {fileID: 2800000, guid: 70d82a788772f774a98b15fdaa50a19a, type: 3}
+    - {fileID: 2800000, guid: 0473686c4284a674e9df417aa99c4007, type: 3}
+    - {fileID: 2800000, guid: 9181b55866bdcb946b87bacef19b8715, type: 3}
+    - {fileID: 2800000, guid: 517f3f2fd5fde3449b4477ff44cd302f, type: 3}
+    - {fileID: 2800000, guid: ad77afa504289f24f9d249853888557d, type: 3}
+    - {fileID: 2800000, guid: 0540034cc4ca1cb479c3310f190fc50c, type: 3}
+    - {fileID: 2800000, guid: ad5e27a9c77f06c46ae05bedd853c685, type: 3}
+    - {fileID: 2800000, guid: b396018749d23594cb8e5c0895ef454b, type: 3}
+    - {fileID: 2800000, guid: 07642c4462d6a9d49b39f8cafe0c5f7d, type: 3}
+    - {fileID: 2800000, guid: de32c391285501843829e930dcf48489, type: 3}
+    - {fileID: 2800000, guid: 9422b0c1ff4e52f4ab795929b8d3c083, type: 3}
+    - {fileID: 2800000, guid: 8dbdea3f7e2e7fb4295b6d4b9c19837b, type: 3}
+    - {fileID: 2800000, guid: 9ef7614e05b84354c972a3866a1507c6, type: 3}
+    - {fileID: 2800000, guid: c080f843db77437498df7deec3954f2b, type: 3}
+    - {fileID: 2800000, guid: 1c4e0892cbc9373438d6ed1f4d4ece02, type: 3}
+    - {fileID: 2800000, guid: 851adb18bc56a75418f3e1d7824ccab5, type: 3}
+    - {fileID: 2800000, guid: ab18539618c6db144a223fa6fffcdb22, type: 3}
+    - {fileID: 2800000, guid: fea6fd05891d69148aee6d96ce2fa0d8, type: 3}
+    - {fileID: 2800000, guid: 51e4b1032c714974582760095716fc45, type: 3}
+    - {fileID: 2800000, guid: 92cf76b49f7a6134086ba8f62bbe1149, type: 3}
+    - {fileID: 2800000, guid: ff25e7bb7e0301c44a2f062e03742352, type: 3}
+    - {fileID: 2800000, guid: d66ebddf127996645a4d133cfeb687fc, type: 3}
+    - {fileID: 2800000, guid: fa083b382ca9d0f47868c6fd1e38ccbb, type: 3}
+    - {fileID: 2800000, guid: a80246a3c7c7537428950e34600b0ff9, type: 3}
+    - {fileID: 2800000, guid: 0d999a6be5dfa8844abfd9a80a83185a, type: 3}
+    - {fileID: 2800000, guid: 5a05c4fbaec16ff44b8484f31a2eafad, type: 3}
+    - {fileID: 2800000, guid: fd22d7fc777bfe94e8d10704cc9e8c5f, type: 3}
+    - {fileID: 2800000, guid: aed0ac699e5d5e34fbf4d1850d41b642, type: 3}
+    - {fileID: 2800000, guid: 5adbbec50522a434394098ec5606fc3f, type: 3}
+    - {fileID: 2800000, guid: 518927e6a2701604c9b4a550c47ebd7e, type: 3}
+    - {fileID: 2800000, guid: 349a8d4bb9d4c7a4caa120507adbc1d8, type: 3}
+    - {fileID: 2800000, guid: 8b8522a7955e05046b6b63acc58a58c0, type: 3}
+    - {fileID: 2800000, guid: f35708d0ca03d5f4a96fd2aefb60b166, type: 3}
+    - {fileID: 2800000, guid: b64737506ac07354180e7dd2b329bd55, type: 3}
+    - {fileID: 2800000, guid: 7c4910672de521142b1772e2e50f8566, type: 3}
+    - {fileID: 2800000, guid: d27efae9230e5524c9ae2f811e31b33d, type: 3}
+    - {fileID: 2800000, guid: e017b48c4b288494e8f26876d631352f, type: 3}
+    totalSpriteSurfaceArea: 6931200
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: b64737506ac07354180e7dd2b329bd55, type: 3}
+  - {fileID: 21300000, guid: f35708d0ca03d5f4a96fd2aefb60b166, type: 3}
+  - {fileID: 21300000, guid: cc1abc718fcfc3d4eadd41f3820778b9, type: 3}
+  - {fileID: 21300000, guid: de32c391285501843829e930dcf48489, type: 3}
+  - {fileID: 21300000, guid: 9422b0c1ff4e52f4ab795929b8d3c083, type: 3}
+  - {fileID: 21300000, guid: 762984c1260a45c47a8efdbbd574ee49, type: 3}
+  - {fileID: 21300000, guid: 9b1659c1c59960e449afb4bd0fa0cca5, type: 3}
+  - {fileID: 21300000, guid: c722e602bc09cbf4a878e1c91931bda7, type: 3}
+  - {fileID: 21300000, guid: 1c4e0892cbc9373438d6ed1f4d4ece02, type: 3}
+  - {fileID: 21300000, guid: 51e4b1032c714974582760095716fc45, type: 3}
+  - {fileID: 21300000, guid: c080f843db77437498df7deec3954f2b, type: 3}
+  - {fileID: 21300000, guid: a80246a3c7c7537428950e34600b0ff9, type: 3}
+  - {fileID: 21300000, guid: 07642c4462d6a9d49b39f8cafe0c5f7d, type: 3}
+  - {fileID: 21300000, guid: 78ca2354c5634dd49b5f0d54c0611bba, type: 3}
+  - {fileID: 21300000, guid: 92cf76b49f7a6134086ba8f62bbe1149, type: 3}
+  - {fileID: 21300000, guid: fea6fd05891d69148aee6d96ce2fa0d8, type: 3}
+  - {fileID: 21300000, guid: ca260b65e71d18e46957e531e6f34b4c, type: 3}
+  - {fileID: 21300000, guid: ad77afa504289f24f9d249853888557d, type: 3}
+  - {fileID: 21300000, guid: 5adbbec50522a434394098ec5606fc3f, type: 3}
+  - {fileID: 21300000, guid: ab18539618c6db144a223fa6fffcdb22, type: 3}
+  - {fileID: 21300000, guid: 518927e6a2701604c9b4a550c47ebd7e, type: 3}
+  - {fileID: 21300000, guid: 7c4910672de521142b1772e2e50f8566, type: 3}
+  - {fileID: 21300000, guid: b396018749d23594cb8e5c0895ef454b, type: 3}
+  - {fileID: 21300000, guid: 8b8522a7955e05046b6b63acc58a58c0, type: 3}
+  - {fileID: 21300000, guid: 851adb18bc56a75418f3e1d7824ccab5, type: 3}
+  - {fileID: 21300000, guid: fa083b382ca9d0f47868c6fd1e38ccbb, type: 3}
+  - {fileID: 21300000, guid: 9181b55866bdcb946b87bacef19b8715, type: 3}
+  - {fileID: 21300000, guid: 70d82a788772f774a98b15fdaa50a19a, type: 3}
+  - {fileID: 21300000, guid: aed0ac699e5d5e34fbf4d1850d41b642, type: 3}
+  - {fileID: 21300000, guid: ad5e27a9c77f06c46ae05bedd853c685, type: 3}
+  - {fileID: 21300000, guid: d27efae9230e5524c9ae2f811e31b33d, type: 3}
+  - {fileID: 21300000, guid: 349a8d4bb9d4c7a4caa120507adbc1d8, type: 3}
+  - {fileID: 21300000, guid: 0d999a6be5dfa8844abfd9a80a83185a, type: 3}
+  - {fileID: 21300000, guid: 1efd24bbcdb51e44f9d9390528c09b48, type: 3}
+  - {fileID: 21300000, guid: ff25e7bb7e0301c44a2f062e03742352, type: 3}
+  - {fileID: 21300000, guid: 5a05c4fbaec16ff44b8484f31a2eafad, type: 3}
+  - {fileID: 21300000, guid: 0540034cc4ca1cb479c3310f190fc50c, type: 3}
+  - {fileID: 21300000, guid: 0473686c4284a674e9df417aa99c4007, type: 3}
+  - {fileID: 21300000, guid: e017b48c4b288494e8f26876d631352f, type: 3}
+  - {fileID: 21300000, guid: fd22d7fc777bfe94e8d10704cc9e8c5f, type: 3}
+  - {fileID: 21300000, guid: 4086c69d8f4a9ab4baabce8045e46096, type: 3}
+  - {fileID: 21300000, guid: 9ef7614e05b84354c972a3866a1507c6, type: 3}
+  - {fileID: 21300000, guid: ed8e0d5e2da1fc74eafd70bd69e1624f, type: 3}
+  - {fileID: 21300000, guid: 517f3f2fd5fde3449b4477ff44cd302f, type: 3}
+  - {fileID: 21300000, guid: 8dbdea3f7e2e7fb4295b6d4b9c19837b, type: 3}
+  - {fileID: 21300000, guid: d282de6ffddfb154799c346a9d1abcc0, type: 3}
+  - {fileID: 21300000, guid: fa07a98f50e15ab498d231e86df56b53, type: 3}
+  - {fileID: 21300000, guid: d66ebddf127996645a4d133cfeb687fc, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - A 45
+  - A 44
+  - A 04
+  - A 21
+  - A 22
+  - A 07
+  - A 08
+  - A 05
+  - A 26
+  - A 30
+  - A 25
+  - A 35
+  - A 20
+  - A 06
+  - A 31
+  - A 29
+  - A 10
+  - A 16
+  - A 40
+  - A 28
+  - A 41
+  - A 46
+  - A 19
+  - A 43
+  - A 27
+  - A 34
+  - A 14
+  - A 12
+  - A 39
+  - A 18
+  - A 47
+  - A 42
+  - A 36
+  - A 11
+  - A 32
+  - A 37
+  - A 17
+  - A 13
+  - A 48
+  - A 38
+  - A 03
+  - A 24
+  - A 02
+  - A 15
+  - A 23
+  - A 09
+  - A 01
+  - A 33
+  m_Tag: AAnim
+  m_IsVariant: 0

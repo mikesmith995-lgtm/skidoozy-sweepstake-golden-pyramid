@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: BonusAnim
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 0b2bd05a6a03b76408cc828e1c6bb6ba, type: 3}
+    - {fileID: 2800000, guid: b87453c41d5e19e4d9497f78fc78e878, type: 3}
+    - {fileID: 2800000, guid: a0b3c91b3cf13dd4abc476e0afa64bed, type: 3}
+    - {fileID: 2800000, guid: 5bb1832d8e1e44b48b2a95e1157d2e9d, type: 3}
+    - {fileID: 2800000, guid: 2b398ac883f53944f90bbb3cd8a5c2c7, type: 3}
+    - {fileID: 2800000, guid: 9bd40701719ff29409945117e7b70b42, type: 3}
+    - {fileID: 2800000, guid: c7b9a2e5f7cedd3408c18e89f7cb5a5b, type: 3}
+    - {fileID: 2800000, guid: 1e51e1337a378ab4bb6431c22bbdd5bb, type: 3}
+    - {fileID: 2800000, guid: 28d2afbb1a772674e9fb0eefa3248288, type: 3}
+    - {fileID: 2800000, guid: e6baecc3e0dc42c48a3fdd707de2f0e4, type: 3}
+    - {fileID: 2800000, guid: 9db6463b87a4b864588e8e1fa54577e1, type: 3}
+    - {fileID: 2800000, guid: aa2fb4b87ab0631499b47abaee671f76, type: 3}
+    - {fileID: 2800000, guid: 4447dc5176a9a9949887dc0045267893, type: 3}
+    - {fileID: 2800000, guid: 16e2c0f3f6f6e814390fafe03e7dfd0b, type: 3}
+    - {fileID: 2800000, guid: e878e3ed5c1a7fc42a96817a91ea8430, type: 3}
+    - {fileID: 2800000, guid: 1e05daf74a6c3b24686d218bdcfdb777, type: 3}
+    - {fileID: 2800000, guid: 6afa7866e27fc794b9e511d5957d0c74, type: 3}
+    - {fileID: 2800000, guid: 01c0c033e68237a4bb300a50ae56664b, type: 3}
+    - {fileID: 2800000, guid: a1a63b0ad2c898a4cbcca45de869c298, type: 3}
+    - {fileID: 2800000, guid: 1aebc3c881b7e2a4d8642316fc34fd64, type: 3}
+    - {fileID: 2800000, guid: 46367ad9a3abbc14cbe16d2580c54194, type: 3}
+    - {fileID: 2800000, guid: cfa1ee31a9a3a7e468c759b88a15f911, type: 3}
+    - {fileID: 2800000, guid: 7e4a6e244fa61d246bd862f0298d8086, type: 3}
+    - {fileID: 2800000, guid: 126e21669c28ce74386b0f9aa1892c56, type: 3}
+    - {fileID: 2800000, guid: 3d57d3ea526ecfb4cbdd187f47c4beab, type: 3}
+    - {fileID: 2800000, guid: 392107aa577008247bbc6a3e861cee72, type: 3}
+    - {fileID: 2800000, guid: 9cbd4af4b435ea44d879f0e795fdc480, type: 3}
+    - {fileID: 2800000, guid: f8b57b0ab6b898740b21fb4599b973d8, type: 3}
+    - {fileID: 2800000, guid: f1fec37e0f377704281257eada7524a9, type: 3}
+    - {fileID: 2800000, guid: 1fe40461a1e62474ea7a2b59d404ccaf, type: 3}
+    - {fileID: 2800000, guid: 7bf5689a1aac01d478706385e02742c4, type: 3}
+    - {fileID: 2800000, guid: 4734e7f6311d3724ca1d272a8d37ede1, type: 3}
+    - {fileID: 2800000, guid: b57289e8e6091444eb0040830f0c75b3, type: 3}
+    - {fileID: 2800000, guid: 9c26abe28eebb5f46be717d3cb32db1c, type: 3}
+    - {fileID: 2800000, guid: 3606efd5f8b1dda45b77b816f55b5c29, type: 3}
+    - {fileID: 2800000, guid: afe23cf77d5323b4e9f136abfe7dd188, type: 3}
+    - {fileID: 2800000, guid: bf948bf79aa49b84daa9c2cdfe9e5337, type: 3}
+    - {fileID: 2800000, guid: a993c1a6e7e97714fa55a6cd12d9c07f, type: 3}
+    - {fileID: 2800000, guid: 77d599b6ae69e924f8dc3b663f2a4a18, type: 3}
+    - {fileID: 2800000, guid: 67540761c7fbda44cbe6317af0232ad5, type: 3}
+    - {fileID: 2800000, guid: 7f3822004c1a573458f03c2366b374ad, type: 3}
+    - {fileID: 2800000, guid: 72cf16ff2e669b544bc20d9de78faf5e, type: 3}
+    - {fileID: 2800000, guid: c2ade4956748b2c479d60362be884c4d, type: 3}
+    - {fileID: 2800000, guid: 61366cce23949d6438fd5e228cb3734e, type: 3}
+    - {fileID: 2800000, guid: 41fb794717dd43344a6c1fb53365770a, type: 3}
+    - {fileID: 2800000, guid: 871f6fd8a25881149be8b75bcab2b7f5, type: 3}
+    - {fileID: 2800000, guid: aab604462c39caa4085b393f570587cc, type: 3}
+    - {fileID: 2800000, guid: 4462977f96c89d34c8a2fd4111dbbfdf, type: 3}
+    totalSpriteSurfaceArea: 6931200
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 7f3822004c1a573458f03c2366b374ad, type: 3}
+  - {fileID: 21300000, guid: 9bd40701719ff29409945117e7b70b42, type: 3}
+  - {fileID: 21300000, guid: cfa1ee31a9a3a7e468c759b88a15f911, type: 3}
+  - {fileID: 21300000, guid: 4447dc5176a9a9949887dc0045267893, type: 3}
+  - {fileID: 21300000, guid: 1fe40461a1e62474ea7a2b59d404ccaf, type: 3}
+  - {fileID: 21300000, guid: 67540761c7fbda44cbe6317af0232ad5, type: 3}
+  - {fileID: 21300000, guid: 9c26abe28eebb5f46be717d3cb32db1c, type: 3}
+  - {fileID: 21300000, guid: 01c0c033e68237a4bb300a50ae56664b, type: 3}
+  - {fileID: 21300000, guid: 1e51e1337a378ab4bb6431c22bbdd5bb, type: 3}
+  - {fileID: 21300000, guid: e6baecc3e0dc42c48a3fdd707de2f0e4, type: 3}
+  - {fileID: 21300000, guid: 16e2c0f3f6f6e814390fafe03e7dfd0b, type: 3}
+  - {fileID: 21300000, guid: 7e4a6e244fa61d246bd862f0298d8086, type: 3}
+  - {fileID: 21300000, guid: b87453c41d5e19e4d9497f78fc78e878, type: 3}
+  - {fileID: 21300000, guid: 9cbd4af4b435ea44d879f0e795fdc480, type: 3}
+  - {fileID: 21300000, guid: c2ade4956748b2c479d60362be884c4d, type: 3}
+  - {fileID: 21300000, guid: 3606efd5f8b1dda45b77b816f55b5c29, type: 3}
+  - {fileID: 21300000, guid: c7b9a2e5f7cedd3408c18e89f7cb5a5b, type: 3}
+  - {fileID: 21300000, guid: aab604462c39caa4085b393f570587cc, type: 3}
+  - {fileID: 21300000, guid: 126e21669c28ce74386b0f9aa1892c56, type: 3}
+  - {fileID: 21300000, guid: 6afa7866e27fc794b9e511d5957d0c74, type: 3}
+  - {fileID: 21300000, guid: a993c1a6e7e97714fa55a6cd12d9c07f, type: 3}
+  - {fileID: 21300000, guid: 77d599b6ae69e924f8dc3b663f2a4a18, type: 3}
+  - {fileID: 21300000, guid: 4734e7f6311d3724ca1d272a8d37ede1, type: 3}
+  - {fileID: 21300000, guid: 41fb794717dd43344a6c1fb53365770a, type: 3}
+  - {fileID: 21300000, guid: 1e05daf74a6c3b24686d218bdcfdb777, type: 3}
+  - {fileID: 21300000, guid: bf948bf79aa49b84daa9c2cdfe9e5337, type: 3}
+  - {fileID: 21300000, guid: afe23cf77d5323b4e9f136abfe7dd188, type: 3}
+  - {fileID: 21300000, guid: aa2fb4b87ab0631499b47abaee671f76, type: 3}
+  - {fileID: 21300000, guid: 1aebc3c881b7e2a4d8642316fc34fd64, type: 3}
+  - {fileID: 21300000, guid: 2b398ac883f53944f90bbb3cd8a5c2c7, type: 3}
+  - {fileID: 21300000, guid: 871f6fd8a25881149be8b75bcab2b7f5, type: 3}
+  - {fileID: 21300000, guid: b57289e8e6091444eb0040830f0c75b3, type: 3}
+  - {fileID: 21300000, guid: 46367ad9a3abbc14cbe16d2580c54194, type: 3}
+  - {fileID: 21300000, guid: a1a63b0ad2c898a4cbcca45de869c298, type: 3}
+  - {fileID: 21300000, guid: f8b57b0ab6b898740b21fb4599b973d8, type: 3}
+  - {fileID: 21300000, guid: 0b2bd05a6a03b76408cc828e1c6bb6ba, type: 3}
+  - {fileID: 21300000, guid: 7bf5689a1aac01d478706385e02742c4, type: 3}
+  - {fileID: 21300000, guid: 392107aa577008247bbc6a3e861cee72, type: 3}
+  - {fileID: 21300000, guid: 3d57d3ea526ecfb4cbdd187f47c4beab, type: 3}
+  - {fileID: 21300000, guid: a0b3c91b3cf13dd4abc476e0afa64bed, type: 3}
+  - {fileID: 21300000, guid: 9db6463b87a4b864588e8e1fa54577e1, type: 3}
+  - {fileID: 21300000, guid: 28d2afbb1a772674e9fb0eefa3248288, type: 3}
+  - {fileID: 21300000, guid: 5bb1832d8e1e44b48b2a95e1157d2e9d, type: 3}
+  - {fileID: 21300000, guid: e878e3ed5c1a7fc42a96817a91ea8430, type: 3}
+  - {fileID: 21300000, guid: f1fec37e0f377704281257eada7524a9, type: 3}
+  - {fileID: 21300000, guid: 61366cce23949d6438fd5e228cb3734e, type: 3}
+  - {fileID: 21300000, guid: 4462977f96c89d34c8a2fd4111dbbfdf, type: 3}
+  - {fileID: 21300000, guid: 72cf16ff2e669b544bc20d9de78faf5e, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Bonus 41
+  - Bonus 06
+  - Bonus 22
+  - Bonus 13
+  - Bonus 30
+  - Bonus 40
+  - Bonus 34
+  - Bonus 18
+  - Bonus 08
+  - Bonus 10
+  - Bonus 14
+  - Bonus 23
+  - Bonus 02
+  - Bonus 27
+  - Bonus 43
+  - Bonus 35
+  - Bonus 07
+  - Bonus 47
+  - Bonus 24
+  - Bonus 17
+  - Bonus 38
+  - Bonus 39
+  - Bonus 32
+  - Bonus 45
+  - Bonus 16
+  - Bonus 37
+  - Bonus 36
+  - Bonus 12
+  - Bonus 20
+  - Bonus 05
+  - Bonus 46
+  - Bonus 33
+  - Bonus 21
+  - Bonus 19
+  - Bonus 28
+  - Bonus 01
+  - Bonus 31
+  - Bonus 26
+  - Bonus 25
+  - Bonus 03
+  - Bonus 11
+  - Bonus 09
+  - Bonus 04
+  - Bonus 15
+  - Bonus 29
+  - Bonus 44
+  - Bonus 48
+  - Bonus 42
+  m_Tag: BonusAnim
+  m_IsVariant: 0

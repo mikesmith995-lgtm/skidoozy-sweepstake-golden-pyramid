@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AnkhAnim
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 947550400025b6f4cb74041e4e6caf3b, type: 3}
+    - {fileID: 2800000, guid: 22f3abcde54063b438a90efec12e303c, type: 3}
+    - {fileID: 2800000, guid: 1ebaf38441fca464ca648015c07ee991, type: 3}
+    - {fileID: 2800000, guid: d93d1946f47440f428ec7ce3ff64e424, type: 3}
+    - {fileID: 2800000, guid: 8bf72d2cc5013e14d84e55ffa4a84094, type: 3}
+    - {fileID: 2800000, guid: 660b4bb0dc026c448828c6fe415e756a, type: 3}
+    - {fileID: 2800000, guid: 9fdb2510bd188e046b3096a9282222ee, type: 3}
+    - {fileID: 2800000, guid: 42fc0219b350eeb4497890d4843d56f2, type: 3}
+    - {fileID: 2800000, guid: 881768a39dc18b3409d18d68f0d8175e, type: 3}
+    - {fileID: 2800000, guid: f27b481775e7d6d46bf0eb076ff55b6d, type: 3}
+    - {fileID: 2800000, guid: 1ecfaba06603e194290d73864116391d, type: 3}
+    - {fileID: 2800000, guid: 8101ec1ec93c78740aa2ac485db7b4fc, type: 3}
+    - {fileID: 2800000, guid: a62cbedc7b09aeb49af267d10148e9a4, type: 3}
+    - {fileID: 2800000, guid: fd2f8c03b89e49142ae2acf27e9c271d, type: 3}
+    - {fileID: 2800000, guid: f1c9b9b7712402146a979f71aea42f21, type: 3}
+    - {fileID: 2800000, guid: 13859c857181b9f4290adfa8049a2631, type: 3}
+    - {fileID: 2800000, guid: efa3828050946334794cbece7e0b7fee, type: 3}
+    - {fileID: 2800000, guid: 62ebc8c70e0cd5c41a2cade8e1861df5, type: 3}
+    - {fileID: 2800000, guid: c008a531c2fea9b45ac769748c1cd3eb, type: 3}
+    - {fileID: 2800000, guid: 8a123f5142340034c8f1b84b8ba1de7d, type: 3}
+    - {fileID: 2800000, guid: b18c986951359734fa74c84a75e2e1b6, type: 3}
+    - {fileID: 2800000, guid: c828ba66ad881d445ae82bb7909087a1, type: 3}
+    - {fileID: 2800000, guid: 796b6ce4f316d4845b166834a8bb59e4, type: 3}
+    - {fileID: 2800000, guid: b92ab8d5dc724f3498c207939ad37b92, type: 3}
+    - {fileID: 2800000, guid: f31258c304e737343975babf5cdad7f7, type: 3}
+    - {fileID: 2800000, guid: 4ac6a5f1b7206dd4fb81f57e7e4fa549, type: 3}
+    - {fileID: 2800000, guid: e6606221880dbb04c82a6af7ab7fc404, type: 3}
+    - {fileID: 2800000, guid: aa8db0cc74ee2a14c834a21e71a88d6f, type: 3}
+    - {fileID: 2800000, guid: 6ee06713ee0237546891761ca7c44d5a, type: 3}
+    - {fileID: 2800000, guid: a1358f62ed3e8e34591694f7110d2863, type: 3}
+    - {fileID: 2800000, guid: 2673d63b22f445f44b0ac4a7d2a53bdf, type: 3}
+    - {fileID: 2800000, guid: f2f78c7712938e444b94db0b053ffcba, type: 3}
+    - {fileID: 2800000, guid: 427f886afa2eb4b4b9a4d44646b2ce41, type: 3}
+    - {fileID: 2800000, guid: 17ecdfe69b1337a4b9f07c5afab3843c, type: 3}
+    - {fileID: 2800000, guid: 179d87a0d5d4ee240b7a52f8d8ac3187, type: 3}
+    - {fileID: 2800000, guid: e1012d26cea3aad449d61c4a861048ea, type: 3}
+    - {fileID: 2800000, guid: eea732ae55ec47948b523e3437b7386d, type: 3}
+    - {fileID: 2800000, guid: b93fb956e9e8dbd47abcb3582beab823, type: 3}
+    - {fileID: 2800000, guid: bf36a886334c6004697cc6e6e21dca23, type: 3}
+    - {fileID: 2800000, guid: dbeddc9451f83c741a1094d7ef023d3c, type: 3}
+    - {fileID: 2800000, guid: 329ebae172fc6264496786fad94a4483, type: 3}
+    - {fileID: 2800000, guid: a309e858cf65688488e54b1dd07f20d4, type: 3}
+    - {fileID: 2800000, guid: a1817761fb623f744a1210add702bed9, type: 3}
+    - {fileID: 2800000, guid: 24bc7a223b873e14793c66df0cb6d865, type: 3}
+    - {fileID: 2800000, guid: be595a622474f804eab8cdd05797d74f, type: 3}
+    - {fileID: 2800000, guid: eb0cea5c99c58184d8c40d090173c548, type: 3}
+    - {fileID: 2800000, guid: 9b482ef0de098524e9af8e7805e3b755, type: 3}
+    - {fileID: 2800000, guid: 4ead6243c5d299942859f9dca710c69d, type: 3}
+    totalSpriteSurfaceArea: 6931200
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 9fdb2510bd188e046b3096a9282222ee, type: 3}
+  - {fileID: 21300000, guid: 947550400025b6f4cb74041e4e6caf3b, type: 3}
+  - {fileID: 21300000, guid: efa3828050946334794cbece7e0b7fee, type: 3}
+  - {fileID: 21300000, guid: 179d87a0d5d4ee240b7a52f8d8ac3187, type: 3}
+  - {fileID: 21300000, guid: 1ecfaba06603e194290d73864116391d, type: 3}
+  - {fileID: 21300000, guid: 660b4bb0dc026c448828c6fe415e756a, type: 3}
+  - {fileID: 21300000, guid: 9b482ef0de098524e9af8e7805e3b755, type: 3}
+  - {fileID: 21300000, guid: e6606221880dbb04c82a6af7ab7fc404, type: 3}
+  - {fileID: 21300000, guid: c008a531c2fea9b45ac769748c1cd3eb, type: 3}
+  - {fileID: 21300000, guid: 8a123f5142340034c8f1b84b8ba1de7d, type: 3}
+  - {fileID: 21300000, guid: a1817761fb623f744a1210add702bed9, type: 3}
+  - {fileID: 21300000, guid: 329ebae172fc6264496786fad94a4483, type: 3}
+  - {fileID: 21300000, guid: 4ac6a5f1b7206dd4fb81f57e7e4fa549, type: 3}
+  - {fileID: 21300000, guid: 24bc7a223b873e14793c66df0cb6d865, type: 3}
+  - {fileID: 21300000, guid: be595a622474f804eab8cdd05797d74f, type: 3}
+  - {fileID: 21300000, guid: a1358f62ed3e8e34591694f7110d2863, type: 3}
+  - {fileID: 21300000, guid: fd2f8c03b89e49142ae2acf27e9c271d, type: 3}
+  - {fileID: 21300000, guid: 6ee06713ee0237546891761ca7c44d5a, type: 3}
+  - {fileID: 21300000, guid: 4ead6243c5d299942859f9dca710c69d, type: 3}
+  - {fileID: 21300000, guid: 881768a39dc18b3409d18d68f0d8175e, type: 3}
+  - {fileID: 21300000, guid: f31258c304e737343975babf5cdad7f7, type: 3}
+  - {fileID: 21300000, guid: 1ebaf38441fca464ca648015c07ee991, type: 3}
+  - {fileID: 21300000, guid: dbeddc9451f83c741a1094d7ef023d3c, type: 3}
+  - {fileID: 21300000, guid: 796b6ce4f316d4845b166834a8bb59e4, type: 3}
+  - {fileID: 21300000, guid: 13859c857181b9f4290adfa8049a2631, type: 3}
+  - {fileID: 21300000, guid: b92ab8d5dc724f3498c207939ad37b92, type: 3}
+  - {fileID: 21300000, guid: e1012d26cea3aad449d61c4a861048ea, type: 3}
+  - {fileID: 21300000, guid: d93d1946f47440f428ec7ce3ff64e424, type: 3}
+  - {fileID: 21300000, guid: b93fb956e9e8dbd47abcb3582beab823, type: 3}
+  - {fileID: 21300000, guid: c828ba66ad881d445ae82bb7909087a1, type: 3}
+  - {fileID: 21300000, guid: bf36a886334c6004697cc6e6e21dca23, type: 3}
+  - {fileID: 21300000, guid: 17ecdfe69b1337a4b9f07c5afab3843c, type: 3}
+  - {fileID: 21300000, guid: f27b481775e7d6d46bf0eb076ff55b6d, type: 3}
+  - {fileID: 21300000, guid: f2f78c7712938e444b94db0b053ffcba, type: 3}
+  - {fileID: 21300000, guid: f1c9b9b7712402146a979f71aea42f21, type: 3}
+  - {fileID: 21300000, guid: 62ebc8c70e0cd5c41a2cade8e1861df5, type: 3}
+  - {fileID: 21300000, guid: a309e858cf65688488e54b1dd07f20d4, type: 3}
+  - {fileID: 21300000, guid: 42fc0219b350eeb4497890d4843d56f2, type: 3}
+  - {fileID: 21300000, guid: b18c986951359734fa74c84a75e2e1b6, type: 3}
+  - {fileID: 21300000, guid: 427f886afa2eb4b4b9a4d44646b2ce41, type: 3}
+  - {fileID: 21300000, guid: 2673d63b22f445f44b0ac4a7d2a53bdf, type: 3}
+  - {fileID: 21300000, guid: 8bf72d2cc5013e14d84e55ffa4a84094, type: 3}
+  - {fileID: 21300000, guid: eb0cea5c99c58184d8c40d090173c548, type: 3}
+  - {fileID: 21300000, guid: aa8db0cc74ee2a14c834a21e71a88d6f, type: 3}
+  - {fileID: 21300000, guid: a62cbedc7b09aeb49af267d10148e9a4, type: 3}
+  - {fileID: 21300000, guid: 22f3abcde54063b438a90efec12e303c, type: 3}
+  - {fileID: 21300000, guid: 8101ec1ec93c78740aa2ac485db7b4fc, type: 3}
+  - {fileID: 21300000, guid: eea732ae55ec47948b523e3437b7386d, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Ankh 07
+  - Ankh 01
+  - Ankh 17
+  - Ankh 35
+  - Ankh 11
+  - Ankh 06
+  - Ankh 47
+  - Ankh 27
+  - Ankh 19
+  - Ankh 20
+  - Ankh 43
+  - Ankh 41
+  - Ankh 26
+  - Ankh 44
+  - Ankh 45
+  - Ankh 30
+  - Ankh 14
+  - Ankh 29
+  - Ankh 48
+  - Ankh 09
+  - Ankh 25
+  - Ankh 03
+  - Ankh 40
+  - Ankh 23
+  - Ankh 16
+  - Ankh 24
+  - Ankh 36
+  - Ankh 04
+  - Ankh 38
+  - Ankh 22
+  - Ankh 39
+  - Ankh 34
+  - Ankh 10
+  - Ankh 32
+  - Ankh 15
+  - Ankh 18
+  - Ankh 42
+  - Ankh 08
+  - Ankh 21
+  - Ankh 33
+  - Ankh 31
+  - Ankh 05
+  - Ankh 46
+  - Ankh 28
+  - Ankh 13
+  - Ankh 02
+  - Ankh 12
+  - Ankh 37
+  m_Tag: AnkhAnim
+  m_IsVariant: 0

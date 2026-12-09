@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CoinAnim
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: e66102518d4b197468d6695f16661983, type: 3}
+    - {fileID: 2800000, guid: 39fabb9a6dae1da41b17f86c302b604f, type: 3}
+    - {fileID: 2800000, guid: 3763694d816d5bd44bba9426c8b9ec55, type: 3}
+    - {fileID: 2800000, guid: a3c3bdc4ddf1ddb4190bc1ca55d7a7a7, type: 3}
+    - {fileID: 2800000, guid: de32af3e82c687445aa2e8bfe96ed78c, type: 3}
+    - {fileID: 2800000, guid: e78572dbfa113c94790d1cab65000d06, type: 3}
+    - {fileID: 2800000, guid: dd112d28bb8e9314ba5938fe789e403c, type: 3}
+    totalSpriteSurfaceArea: 473200
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: e66102518d4b197468d6695f16661983, type: 3}
+  - {fileID: 21300000, guid: a3c3bdc4ddf1ddb4190bc1ca55d7a7a7, type: 3}
+  - {fileID: 21300000, guid: dd112d28bb8e9314ba5938fe789e403c, type: 3}
+  - {fileID: 21300000, guid: 39fabb9a6dae1da41b17f86c302b604f, type: 3}
+  - {fileID: 21300000, guid: e78572dbfa113c94790d1cab65000d06, type: 3}
+  - {fileID: 21300000, guid: 3763694d816d5bd44bba9426c8b9ec55, type: 3}
+  - {fileID: 21300000, guid: de32af3e82c687445aa2e8bfe96ed78c, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Coin Spin 1
+  - Coin Spin 4
+  - Coin Spin 7
+  - Coin Spin 2
+  - Coin Spin 6
+  - Coin Spin 3
+  - Coin Spin 5
+  m_Tag: CoinAnim
+  m_IsVariant: 0
